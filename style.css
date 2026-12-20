@@ -1,0 +1,21 @@
+h1 {
+    font-family: 'Arial', sans-serif;
+    size: 24px;
+    text-align: center;
+    color: #333;
+    background-color: #ecd316;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+
+}
+
+p {
+    font-family: 'Verdana', sans-serif;
+    size: 16px;
+    font-weight: bold;
+    color: #666;
+    background-color: #b20ed3;
+    padding: 25px 80px 25px 80px; 
+}
